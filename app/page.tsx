@@ -4,7 +4,7 @@ import { supabase } from './supabase'
 export default function Home() {
   const [showForm, setShowForm] = useState(false)
   const [jobs, setJobs] = useState([])
-  const [user, setUser] = useState(null)
+  const [user, setUser] = useState<any>(null)
 
   const signInWithGoogle = async () => {
     await supabase.auth.signInWithOAuth({
