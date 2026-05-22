@@ -99,14 +99,7 @@ const addJob = async () => {
       return
     }
 
-  const newJob = {
-    customer,
-    appliance,
-    problem,
-    status: 'Pending'
-  }
-
-  setJobs([...jobs, newJob])
+  fetchJobs()
 
   setCustomer('')
   setAppliance('')
