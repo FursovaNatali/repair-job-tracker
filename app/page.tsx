@@ -56,26 +56,6 @@ const [search, setSearch] = useState('')
 const addJob = async () => {
 
   if (editingId) {
-    await supabase
-      .from('jobs')
-      .update({
-        customer,
-        appliance,
-        problem
-      })
-      .eq('id', editingId)
-  
-    setEditingId(null)
-    fetchJobs()
-  
-    setCustomer('')
-    setAppliance('')
-    setProblem('')
-  
-    return
-  }
-
-  if (editingId) {
     const { error } = await supabase
       .from('jobs')
       .update({
