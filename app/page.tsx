@@ -11,7 +11,7 @@ export default function Home() {
       provider: 'google'
     })
   }
-
+  
   const signOut = async () => {
     await supabase.auth.signOut()
     setUser(null)
