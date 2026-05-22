@@ -256,7 +256,7 @@ Save Job
 
         <div className="w-1/3">
 
-          <div className="bg-white p-4 rounded shadow mb-4">
+        <div className="bg-white p-4 rounded shadow mb-4 max-h-[400px] overflow-y-auto">
             <h2 className="font-bold">Pending</h2>
             <p>
 {
@@ -312,7 +312,7 @@ Edit
 }
           </div>
 
-          <div className="bg-white p-4 rounded shadow mb-4">
+          <div className="bg-white p-4 rounded shadow mb-4 max-h-[400px] overflow-y-auto">
   <h2 className="font-bold">In Progress</h2>
 
   <p>
@@ -337,7 +337,7 @@ Edit
     ))}
 </div>
 
-          <div className="bg-white p-4 rounded shadow">
+<div className="bg-white p-4 rounded shadow mb-4 max-h-[400px] overflow-y-auto">
   <h2 className="font-bold">Completed</h2>
 
   <p>
