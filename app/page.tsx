@@ -75,6 +75,31 @@ const addJob = async () => {
     return
   }
 
+  if (editingId) {
+    const { error } = await supabase
+      .from('jobs')
+      .update({
+        customer,
+        appliance,
+        problem
+      })
+      .eq('id', editingId)
+  
+    if (error) {
+      alert(error.message)
+      return
+    }
+  
+    fetchJobs()
+  
+    setEditingId(null)
+    setCustomer('')
+    setAppliance('')
+    setProblem('')
+  
+    return
+  }
+
   const { error } = await supabase
     .from('jobs')
     .insert([
