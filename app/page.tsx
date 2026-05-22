@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import { supabase } from './supabase'
 export default function Home() {
   const [showForm, setShowForm] = useState(false)
-  const [jobs, setJobs] = useState([])
+  const [jobs, setJobs] = useState<any[]>([])
   const [user, setUser] = useState<any | null>(null)
 
   const signInWithGoogle = async () => {
@@ -11,7 +11,7 @@ export default function Home() {
       provider: 'google'
     })
   }
-  
+
   const signOut = async () => {
     await supabase.auth.signOut()
     setUser(null)
